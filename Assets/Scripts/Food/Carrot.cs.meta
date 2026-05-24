@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 7d9e9f6aff1a4906bdb8685aa6106d4d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - somDeInteracao: {fileID: 8300000, guid: c4ba6436bdf9d134894c132824def13f, type: 3}
+  - _foodData: {instanceID: 0}
+  - _foodRender: {instanceID: 0}
+  - _growTimerUI: {instanceID: 0}
+  - _particleSystem: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
